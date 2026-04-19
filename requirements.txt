@@ -1,0 +1,6 @@
+# Python dependencies (if any)
+# This is a Next.js project, but here are some common utilities for data processing
+numpy==1.26.4
+pandas==2.2.1
+requests==2.31.0
+python-dotenv==1.0.1
