@@ -116,11 +116,11 @@ export default function Info() {
           
           <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {[
-              { name: language === "en" ? "Pharmacy Portal" : "Pharmacy Portal", url: "https://pharmacy.cg.nic.in", desc: language === "en" ? "Medicine and pharmacy services" : "Dawa aur pharmacy sevaen" },
               { name: language === "en" ? "MGNREGA" : "MGNREGA", url: "https://nrega.nic.in", desc: language === "en" ? "Employment guarantee scheme" : "Rozgar guarantee yojna" },
               { name: language === "en" ? "CG Vyapam" : "CG Vyapam", url: "https://vyapamcg.cgstate.gov.in/Posts?tag=ONLINE%20APPLICATION", desc: language === "en" ? "Professional examination board" : "Professional pariksha board" },
-              { name: language === "en" ? "SSC" : "SSC", url: "https://ssc.nic.in", desc: language === "en" ? "Staff Selection Commission" : "Staff Selection Commission" },
+              { name: language === "en" ? "SSC" : "SSC", url: "https://ssc.gov.in/", desc: language === "en" ? "Staff Selection Commission" : "Staff Selection Commission" },
               { name: language === "en" ? "CGPSC" : "CGPSC", url: "https://psc.cg.gov.in", desc: language === "en" ? "Public Service Commission" : "Public Service Commission" },
+              { name: language === "en" ? "CG Labour" : "CG Labour", url: "https://shramevjayate.cg.gov.in/shramik", desc: language === "en" ? "Labor and employment services" : "Shramik portal" },
               { name: language === "en" ? "CG Khadya" : "CG Khadya", url: "https://khadya.cg.nic.in", desc: language === "en" ? "Food and civil supplies" : "Khadhya aur civil supplies" },
               { name: language === "en" ? "Surajpur District" : "Surajpur Jila", url: "https://surajpur.nic.in/", desc: language === "en" ? "Surajpur district official website" : "Surajpur jila official website" },
               { name: language === "en" ? "CG Bhunaksha" : "CG Bhunaksha", url: "https://bhunaksha.cg.nic.in/", desc: language === "en" ? "Chhattisgarh land records and revenue portal" : "Chhattisgarh jamabandi aur revenue portal" },
